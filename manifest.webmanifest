@@ -1,0 +1,11 @@
+{
+  "name": "Nông trại vui vẻ - RPG",
+  "short_name": "Happy Farm",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2c4a4e",
+  "theme_color": "#2c4a4e"
+}
