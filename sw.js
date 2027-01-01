@@ -1,8 +1,8 @@
 /* Service worker: lưu sẵn toàn bộ game để chơi offline. Không chạy trực tiếp file này:
    lúc build, vite.config.js chép nó ra dist/sw.js, điền danh sách file của bản build và mã phiên bản.
    Mỗi bản build có cache riêng; bản mới cài xong thì xoá cache cũ của game này (game khác cùng địa chỉ dùng chung kho cache, không đụng tới). */
-const CACHE = 'my-happy-farm-1798737294844';
-const FILES = ["./","assets/index-DTvizW5v.js","assets/browserAll--WKUzFP4.js","assets/init-h1TRFPrk.js","assets/webworkerAll-uO7RU57U.js","assets/index-BmithZcY.css","index.html","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","manifest.webmanifest","fonts/baloo2-latin-ext.woff2","fonts/baloo2-latin.woff2","fonts/baloo2-vietnamese.woff2"];
+const CACHE = 'my-happy-farm-1798801639742';
+const FILES = ["./","assets/index-Df8QhQTI.js","assets/browserAll-CZN4d_SW.js","assets/init-CdcX1pNa.js","assets/webworkerAll-D86i0eg3.js","assets/index-zY-sl2OZ.css","index.html","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","manifest.webmanifest","fonts/baloo2-latin-ext.woff2","fonts/baloo2-latin.woff2","fonts/baloo2-vietnamese.woff2"];
 
 // cache: 'reload': tải thẳng từ máy chủ. Lấy qua HTTP cache (GitHub Pages cho giữ 10 phút) thì 2 lần deploy gần nhau
 // có thể lưu index.html của bản trước, trỏ tới file JS / CSS đã bị xoá: mở app chỉ còn trang trắng không CSS.
